@@ -15,16 +15,16 @@ WinIsland 为 Windows 带来**灵动岛**体验。
 
 ## 下载
 
-下载在[Github Release](https://github.com/Neamyoo-dev/Winisland-Mirror/releases/)
+下载在[Github Release](https://github.com/Neamyoo-dev/Winisland-NextGen/releases/)
 
 ## 构建项目
 
 安装包含 **Cargo** 的 **Rust** 工具链，然后运行：
 
 ```cmd
-git clone https://github.com/Neamyoo-dev/Winisland-Mirror.git
+git clone https://github.com/Neamyoo-dev/Winisland-NextGen.git
 
-cd Winisland-Mirror
+cd Winisland-NextGen
 
 cargo build --release
 ```

@@ -18,16 +18,16 @@ WinIsland brings the **Dynamic Island** experience to Windows.
 
 ## Download
 
-Download in [Github Release](https://github.com/Neamyoo-dev/Winisland-Mirror/releases/)
+Download in [Github Release](https://github.com/Neamyoo-dev/Winisland-NextGen/releases/)
 
 ## Build
 
 Install the **Rust** toolchain, which includes **Cargo**, then run:
 
 ```cmd
-git clone https://github.com/Neamyoo-dev/Winisland-Mirror.git
+git clone https://github.com/Neamyoo-dev/Winisland-NextGen.git
 
-cd Winisland-Mirror
+cd Winisland-NextGen
 
 cargo build --release
 ```
