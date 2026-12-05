@@ -8,22 +8,32 @@ English | [简体中文](./README-zh.md)
 
 **Jasmine Island is a fork of WinIsland.**
 
-It is a companion project to [Jasmine Client](https://github.com/Neamyoo-dev/Jasmine), a
+It is a companion project to [Jasmine Client](https://github.com/JasmineMods/Jasmine), a
 Minecraft Fabric client. It is not part of the WinIslandProject organisation and is not
 supported, endorsed, or maintained by the WinIsland authors.
 
 The fork is being adapted for close integration with Jasmine Client, and will ship in two
 forms: a **Windows** build and a **Minecraft mod** (Fabric and NeoForge).
 
+## Design
+
+Jasmine Island does **not** follow Apple's Dynamic Island, and does not try to imitate
+iOS. The upstream project models its look on the Dynamic Island; this fork keeps the idea
+of a floating, always-available island and gives it a visual language of its own, built
+around Jasmine's identity.
+
+That means the upstream screenshots and styling no longer describe this project. Expect
+the layout, motion, and colour to diverge further as the design is worked out.
+
 ## Status
 
 The Windows build is the current focus and is usable today. The Minecraft mod is planned,
 not released. Expect the interface and the plugin contract to move while the two targets
-are being brought together.
+and the new design are being brought together.
 
 ## Download
 
-Builds are published on the [releases page](https://github.com/Neamyoo-dev/Jasmine-Island/releases/).
+Builds are published on the [releases page](https://github.com/JasmineMods/Jasmine-Island/releases/).
 The installer is signed with a self-signed certificate, so Windows shows a SmartScreen
 warning the first time it runs; check where the file came from before running it.
 
@@ -32,7 +42,7 @@ warning the first time it runs; check where the file came from before running it
 Install the **Rust** toolchain, which includes **Cargo**, then run:
 
 ```cmd
-git clone https://github.com/Neamyoo-dev/Jasmine-Island.git
+git clone https://github.com/JasmineMods/Jasmine-Island.git
 
 cd Jasmine-Island
 
