@@ -2,41 +2,56 @@
   <img src="resources/info-en.png" width="350" alt="">
 </p>
 
-# WinIsland
+# Jasmine Island
 
 English | [简体中文](./README-zh.md)
 
-> [!IMPORTANT]
-> **This repository is a personal mirror.** It is one person's copy of the
-> WinIsland source and its full history, kept alive after the original
-> organisation stopped being reachable.
->
-> It does **not** accept pull requests. Anything opened here is closed
-> without review. There is no support commitment and no release schedule.
+**Jasmine Island is a fork of WinIsland.**
 
-WinIsland brings the **Dynamic Island** experience to Windows.
+It is a companion project to [Jasmine Client](https://github.com/Neamyoo-dev/Jasmine), a
+Minecraft Fabric client. It is not part of the WinIslandProject organisation and is not
+supported, endorsed, or maintained by the WinIsland authors.
+
+The fork is being adapted for close integration with Jasmine Client, and will ship in two
+forms: a **Windows** build and a **Minecraft mod** (Fabric and NeoForge).
+
+## Status
+
+The Windows build is the current focus and is usable today. The Minecraft mod is planned,
+not released. Expect the interface and the plugin contract to move while the two targets
+are being brought together.
 
 ## Download
 
-Download in [Github Release](https://github.com/Neamyoo-dev/Winisland-NextGen/releases/)
+Builds are published on the [releases page](https://github.com/Neamyoo-dev/Jasmine-Island/releases/).
+The installer is signed with a self-signed certificate, so Windows shows a SmartScreen
+warning the first time it runs; check where the file came from before running it.
 
 ## Build
 
 Install the **Rust** toolchain, which includes **Cargo**, then run:
 
 ```cmd
-git clone https://github.com/Neamyoo-dev/Winisland-NextGen.git
+git clone https://github.com/Neamyoo-dev/Jasmine-Island.git
 
-cd Winisland-NextGen
+cd Jasmine-Island
 
 cargo build --release
 ```
 
+## Relationship to WinIsland
+
+This repository started from the WinIsland source tree and keeps its history. Everything
+below the fork point is the work of the WinIsland contributors; changes made here are not
+theirs. Bug reports for this fork belong here, not upstream.
+
 ## Privacy
 
-WinIsland collects no telemetry. See the [privacy policy](PRIVACY.md) for what it
+Jasmine Island collects no telemetry. See the [privacy policy](PRIVACY.md) for what it
 processes and which features use the network.
 
 ## License
 
-This project is licensed under the [GNU General Public License v3.0](LICENSE).
+This project is licensed under the [GNU General Public License v3.0](LICENSE), inherited
+from WinIsland. As a derivative work it stays under the same licence, and the original
+copyright notices are retained.
